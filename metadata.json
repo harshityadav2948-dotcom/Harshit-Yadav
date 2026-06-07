@@ -1,0 +1,6 @@
+{
+  "name": "Revision Tracker Pro",
+  "description": "A premium spaced repetition tracker for competitive exams like NEET, JEE, and UPSC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
